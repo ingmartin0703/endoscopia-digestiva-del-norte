@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Centro de Video Endoscopía Digestiva del Norte | Trujillo</title>
+<meta name="description" content="Endoscopía avanzada, manga gástrica, bypass gástrico y cirugía de revisión en Trujillo. Gastroenterología y cirugía general laparoscópica.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="img/simbolo.svg">
+<link rel="preload" href="fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bg-white font-sans text-tinta antialiased">
+<a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:font-semibold">Ir al contenido</a>
+
+<header class="sticky top-0 z-40 border-b border-niebla-2 bg-white px-5 lg:px-8">
+  <div class="mx-auto flex h-24 max-w-7xl items-center justify-between gap-6">
+    <a href="#inicio" class="marca"><img src="img/simbolo.svg" width="80" height="80" alt="" class="size-16 sm:size-20"><span class="marca-nombre"><span>Centro de Video</span> <strong>Endoscopía Digestiva</strong> <span>del Norte</span></span></a>
+    <nav aria-label="Principal" class="hidden items-center gap-7 whitespace-nowrap font-semibold xl:flex">
+      <a class="enlace" href="#servicios">Servicios</a>
+      <a class="enlace" href="#imc">Calcula tu IMC</a>
+      <a class="enlace" href="#proceso">Tu atención</a>
+      <a class="enlace" href="#testimonios">Testimonios</a>
+      <a class="enlace" href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#contacto" class="boton boton-luz hidden sm:inline-flex">Agendar consulta</a>
+      <button id="abrir-menu" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú" class="grid size-12 cursor-pointer place-items-center rounded-xl text-profundo active:bg-niebla xl:hidden">
+        <span class="ico-abrir"><svg aria-hidden="true" class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /> </svg></span><span class="ico-cerrar hidden"><svg aria-hidden="true" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></span>
+      </button>
+    </div>
+  </div>
+  <nav id="menu-movil" aria-label="Menú móvil" hidden class="absolute inset-x-0 top-full max-h-[calc(100dvh-6rem)] overflow-y-auto border-b border-niebla-2 bg-white px-5 pb-6 pt-2 shadow-xl shadow-profundo/10 xl:hidden">
+    <a class="enlace-movil" href="#servicios">Servicios</a>
+    <a class="enlace-movil" href="#imc">Calcula tu IMC</a>
+    <a class="enlace-movil" href="#proceso">Tu atención</a>
+    <a class="enlace-movil" href="#testimonios">Testimonios</a>
+    <a class="enlace-movil" href="#preguntas">Preguntas</a>
+    <a href="#contacto" class="boton boton-luz mt-5 w-full">Agendar consulta</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<!-- HERO -->
+<section id="inicio" class="overflow-hidden bg-profundo px-5 text-white lg:px-8">
+  <div class="mx-auto grid max-w-7xl items-center gap-12 pb-16 pt-12 lg:grid-cols-[1fr_1.02fr] lg:gap-10 lg:py-14">
+    <div>
+      <h1 class="max-w-[13ch] text-[2.6rem] font-extrabold leading-[1.04] tracking-tight sm:text-6xl xl:text-7xl">Vemos por dentro lo que te molesta, y lo tratamos.</h1>
+      <p class="mt-6 max-w-[46ch] text-lg leading-relaxed text-celeste sm:text-xl">Endoscopía avanzada, manga gástrica, bypass gástrico y cirugía de revisión en Trujillo, con la experiencia de dos especialidades: gastroenterología y cirugía general.</p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#contacto" class="boton boton-luz boton-grande">Agendar consulta</a>
+        <a href="#servicios" class="boton boton-borde boton-grande">Ver servicios</a>
+      </div>
+    </div>
+
+    <div id="visor" data-estado="endoscopia" class="mx-auto w-full max-w-[34rem]">
+      <div class="relative">
+        <svg viewBox="0 0 600 600" role="img" aria-labelledby="visor-titulo" class="block w-full">
+          <title id="visor-titulo">Ilustración del estómago según el procedimiento elegido</title>
+          <defs>
+            <clipPath id="lente"><circle cx="300" cy="300" r="284"/></clipPath>
+            <radialGradient id="fondo-lente" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe3f3"/></radialGradient>
+            <radialGradient id="luz"><stop offset="0" stop-color="#fff3cf"/><stop offset=".35" stop-color="#ffc043" stop-opacity=".75"/><stop offset="1" stop-color="#ffc043" stop-opacity="0"/></radialGradient>
+            <path id="est-normal" d="M296 180C300 230 306 280 280 312 262 334 240 340 214 347L210 385C236 398 262 420 310 428 400 440 470 370 474 270 478 190 462 122 406 118 366 116 344 140 336 178Z"/>
+            <path id="est-manga" d="M296 180C300 230 306 280 280 312 262 334 240 340 214 347L210 385C252 396 304 384 328 342 352 300 344 236 336 178Z"/>
+            <path id="est-revision" d="M296 180C300 230 306 280 280 312 262 334 240 340 214 347L210 385C250 398 322 402 358 350 390 300 392 236 336 178Z"/>
+            <path id="est-bolsa" d="M296 176C292 200 290 224 304 234 322 244 354 238 356 214 357 196 344 188 336 176Z"/>
+            <path id="est-remanente" d="M302 268C302 288 294 298 280 312 262 334 240 340 214 347L210 385C236 398 262 420 310 428 400 440 470 370 474 270 478 190 462 122 406 118 384 118 372 134 374 170 378 220 372 252 334 260 318 262 304 262 302 268Z"/>
+          </defs>
+          <circle cx="300" cy="300" r="298" fill="#1c69ad"/>
+          <g clip-path="url(#lente)">
+            <rect width="600" height="600" fill="url(#fondo-lente)"/>
+
+            <!-- contornos -->
+            <g fill="none" stroke="#b9503f" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M316-20V184" stroke-width="46"/>
+              <path d="M212 366C146 358 124 396 126 446 130 506 190 516 240 496 292 476 350 470 392 494 440 522 426 566 372 566 300 566 260 540 200 590" stroke-width="46"/>
+            </g>
+            <g class="capa capa-endoscopia" fill="#b9503f" stroke="#b9503f" stroke-width="8" stroke-linejoin="round"><use href="#est-normal"/></g>
+            <g class="capa capa-manga">
+              <use href="#est-normal" fill="#ffffff" fill-opacity=".55" stroke="#1c69ad" stroke-width="3" stroke-dasharray="9 9"/>
+              <use href="#est-manga" fill="#b9503f" stroke="#b9503f" stroke-width="8" stroke-linejoin="round"/>
+            </g>
+            <g class="capa capa-bypass" stroke-linejoin="round">
+              <use href="#est-remanente" fill="#c9a5a0" stroke="#c9a5a0" stroke-width="8"/>
+              <use href="#est-bolsa" fill="#b9503f" stroke="#b9503f" stroke-width="8"/>
+            </g>
+            <g class="capa capa-revision" fill="#b9503f" stroke="#b9503f" stroke-width="8" stroke-linejoin="round"><use href="#est-revision"/></g>
+
+            <!-- rellenos -->
+            <g fill="none" stroke="#f3a898" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M316-20V184" stroke-width="38"/>
+              <path d="M212 366C146 358 124 396 126 446 130 506 190 516 240 496 292 476 350 470 392 494 440 522 426 566 372 566 300 566 260 540 200 590" stroke-width="38"/>
+            </g>
+            <g class="capa capa-endoscopia">
+              <use href="#est-normal" fill="#f3a898"/>
+              <path d="M436 160C452 230 440 330 356 384M402 150C422 230 408 310 330 362M368 170C382 240 370 300 304 344" fill="none" stroke="#d97d6b" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="384" cy="290" r="104" fill="url(#luz)"/>
+              <path class="sonda" pathLength="1" d="M316-20V170C316 226 330 262 374 284" fill="none" stroke="#0b2c57" stroke-width="15" stroke-linecap="round"/>
+              <circle class="punta" cx="378" cy="286" r="10" fill="#fff3cf" stroke="#0b2c57" stroke-width="5"/>
+            </g>
+            <g class="capa capa-manga">
+              <use href="#est-manga" fill="#f3a898"/>
+              <path d="M336 184C344 238 350 298 326 340 304 378 256 390 212 388" fill="none" stroke="#0b2c57" stroke-width="5" stroke-dasharray="3 8"/>
+            </g>
+            <g class="capa capa-bypass">
+              <use href="#est-remanente" fill="#ead3cf"/>
+              <path d="M332 214C328 310 356 380 340 470" fill="none" stroke="#b9503f" stroke-width="46"/>
+              <path d="M332 214C328 310 356 380 338 492" fill="none" stroke="#f3a898" stroke-width="38"/>
+              <use href="#est-bolsa" fill="#f3a898"/>
+              <path class="flujo" d="M316-10V190C318 226 332 236 332 262 332 330 356 390 340 470 338 484 360 482 388 496 436 522 424 564 372 566 300 566 260 540 210 582" fill="none" stroke="#0b2c57" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+            </g>
+            <g class="capa capa-revision">
+              <use href="#est-revision" fill="#f3a898"/>
+              <path d="M340 220C362 262 356 312 322 350" fill="none" stroke="#d97d6b" stroke-width="5" stroke-linecap="round"/>
+              <g fill="none" stroke="#0b2c57" stroke-width="5"><circle cx="316" cy="184" r="36"/><circle cx="352" cy="298" r="46"/></g>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div role="group" aria-label="Elige un procedimiento" class="relative mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+        <button type="button" class="opcion" data-ver="endoscopia" aria-pressed="true">Endoscopía</button>
+        <button type="button" class="opcion" data-ver="manga" aria-pressed="false">Manga</button>
+        <button type="button" class="opcion" data-ver="bypass" aria-pressed="false">Bypass</button>
+        <button type="button" class="opcion" data-ver="revision" aria-pressed="false">Revisión</button>
+      </div>
+      <p id="visor-texto" aria-live="polite" class="mt-4 min-h-[5.25rem] text-base leading-relaxed text-celeste sm:min-h-[3.5rem]">Una cámara delgada con luz entra por la boca y muestra en video el esófago, el estómago y el duodeno.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ESPECIALISTA -->
+<section id="especialista" aria-labelledby="t-especialista" class="px-5 pt-20 lg:px-8 lg:pt-28">
+  <div class="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[0.8fr_1fr] lg:gap-20">
+    <div class="retrato"><img src="img/retrato.webp" width="760" height="687" alt="Edgar Roldán Pereda, con lentes y sonriendo"></div>
+    <div>
+      <h2 id="t-especialista" class="titulo">Edgar Roldán Pereda</h2>
+      <p class="mt-5 max-w-[54ch] text-lg leading-relaxed text-tinta-2">Especialista en gastroenterología y en cirugía general. Puede estudiar tu problema digestivo y, si necesitas una operación, orientarte con el conocimiento de ambas especialidades.</p>
+      <dl class="mt-8 grid gap-5 text-lg">
+        <div class="registro"><dt>Gastroenterología</dt><dd>RNE 033600</dd></div>
+        <div class="registro"><dt>Cirugía general</dt><dd>RNE 012991</dd></div>
+        <div class="registro"><dt>Colegio Médico del Perú</dt><dd>CMP 028508</dd></div>
+      </dl>
+      <p class="mt-5 leading-relaxed text-tinta-2">Puedes verificar estos registros en el Colegio Médico del Perú.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section aria-labelledby="t-beneficios" class="px-5 py-20 lg:px-8 lg:py-28">
+  <div class="mx-auto max-w-7xl">
+    <h2 id="t-beneficios" class="titulo max-w-[24ch]">Del diagnóstico al tratamiento, con el mismo especialista</h2>
+    <div class="mt-12 grid gap-5 lg:grid-cols-3">
+      <article class="tarjeta overflow-hidden bg-azul text-white lg:col-span-2 lg:grid lg:grid-cols-2">
+        <div class="p-7 sm:p-9">
+          <span class="icono bg-white/15 text-white"><svg aria-hidden="true" class="lucide lucide-video" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" /> <rect x="2" y="6" width="14" height="12" rx="2" /> </svg></span>
+          <h3 class="mt-6 text-2xl font-bold">Ves lo mismo que ve tu médico</h3>
+          <p class="mt-3 leading-relaxed text-white/90">El examen se realiza en video. Así tu médico puede mostrarte qué encontró y explicarte por qué recomienda cada tratamiento.</p>
+        </div>
+        <img src="img/endoscopio.jpg" width="425" height="183" alt="Manos con guantes sosteniendo un endoscopio" class="h-56 w-full object-cover lg:h-full">
+      </article>
+      <article class="tarjeta bg-niebla p-7 sm:p-9">
+        <span class="icono bg-white text-azul"><svg aria-hidden="true" class="lucide lucide-stethoscope" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 2v2" /> <path d="M5 2v2" /> <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" /> <path d="M8 15a6 6 0 0 0 12 0v-3" /> <circle cx="20" cy="10" r="2" /> </svg></span>
+        <h3 class="mt-6 text-xl font-bold">Dos especialidades en una consulta</h3>
+        <p class="mt-3 leading-relaxed text-tinta-2">Tu caso se mira desde la gastroenterología y desde la cirugía general.</p>
+      </article>
+      <article class="tarjeta bg-niebla p-7 sm:p-9">
+        <span class="icono bg-white text-azul"><svg aria-hidden="true" class="lucide lucide-scan-search" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <circle cx="12" cy="12" r="3" /> <path d="m16 16-1.9-1.9" /> </svg></span>
+        <h3 class="mt-6 text-xl font-bold">Incisiones pequeñas</h3>
+        <p class="mt-3 leading-relaxed text-tinta-2">La laparoscopía permite operar con cámara, sin una herida grande en el abdomen.</p>
+      </article>
+      <article class="tarjeta bg-niebla p-7 sm:p-9 lg:col-span-2">
+        <span class="icono bg-white text-azul"><svg aria-hidden="true" class="lucide lucide-heart-handshake" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /> <path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66" /> <path d="m18 15-2-2" /> <path d="m15 18-2-2" /> </svg></span>
+        <h3 class="mt-6 text-xl font-bold">Seguimiento después de tu procedimiento</h3>
+        <p class="mt-3 max-w-[60ch] leading-relaxed text-tinta-2">Una cirugía para bajar de peso necesita controles y cambios de alimentación. Te orientamos en cada etapa, no solo el día de la operación.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" aria-labelledby="t-servicios" class="bg-niebla px-5 py-20 lg:px-8 lg:py-28">
+  <div class="mx-auto max-w-7xl">
+    <h2 id="t-servicios" class="titulo">Nuestros servicios</h2>
+
+    <article class="mt-12 grid gap-8 rounded-[2rem] bg-white p-7 sm:p-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
+      <div>
+        <h3 class="text-3xl font-bold tracking-tight">Endoscopía avanzada</h3>
+        <p class="mt-4 max-w-[58ch] text-lg leading-relaxed text-tinta-2">Permite observar el aparato digestivo por dentro y, en muchos casos, tratar el problema durante el mismo examen y sin cirugía.</p>
+        <button type="button" data-servicio="Endoscopía avanzada" class="boton boton-azul mt-7">Consultar por endoscopía</button>
+      </div>
+      <ul class="grid content-center gap-4 text-lg">
+        <li class="visto"><svg aria-hidden="true" class="lucide lucide-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 6 9 17l-5-5" /> </svg>Buscar la causa de acidez, dolor, sangrado o dificultad para tragar</li>
+        <li class="visto"><svg aria-hidden="true" class="lucide lucide-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 6 9 17l-5-5" /> </svg><span>Tomar biopsias y detectar <i>Helicobacter pylori</i></span></li>
+        <li class="visto"><svg aria-hidden="true" class="lucide lucide-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 6 9 17l-5-5" /> </svg>Retirar pólipos cuando corresponde</li>
+      </ul>
+    </article>
+
+    <div class="mt-16 max-w-3xl">
+      <h3 class="text-3xl font-bold tracking-tight">Cirugía bariátrica</h3>
+      <p class="mt-4 text-lg leading-relaxed text-tinta-2">Son operaciones para tratar la obesidad y las enfermedades relacionadas. Compara las opciones y conversa con el cirujano cuál es adecuada para ti.</p>
+    </div>
+    <div class="mt-8 grid gap-5 lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] lg:gap-y-0">
+      <article class="comparar">
+        <h4>Manga gástrica</h4>
+        <div><strong>En qué consiste</strong><p>Se retira cerca del 80 % del estómago y queda un tubo delgado.</p></div>
+        <div><strong>Cuándo se considera</strong><p>Cuando se busca reducir la cantidad de comida sin modificar el intestino.</p></div>
+        <div><strong>Qué debes saber</strong><p>No es reversible y puede causar o empeorar el reflujo.</p></div>
+        <button type="button" data-servicio="Manga gástrica" class="boton boton-linea">Consultar por manga</button>
+      </article>
+      <article class="comparar">
+        <h4>Bypass gástrico</h4>
+        <div><strong>En qué consiste</strong><p>Se crea una bolsa pequeña de estómago y se conecta directamente al intestino.</p></div>
+        <div><strong>Cuándo se considera</strong><p>Con frecuencia, si además hay diabetes tipo 2 o reflujo importante.</p></div>
+        <div><strong>Qué debes saber</strong><p>Requiere tomar vitaminas y hacerse controles de por vida.</p></div>
+        <button type="button" data-servicio="Bypass gástrico" class="boton boton-linea">Consultar por bypass</button>
+      </article>
+      <article class="comparar">
+        <h4>Cirugía de revisión</h4>
+        <div><strong>En qué consiste</strong><p>Corrige o convierte una cirugía bariátrica realizada antes.</p></div>
+        <div><strong>Cuándo se considera</strong><p>Si recuperaste peso, tienes reflujo o hubo una complicación.</p></div>
+        <div><strong>Qué debes saber</strong><p>Es más compleja que la primera operación y exige estudios previos.</p></div>
+        <button type="button" data-servicio="Cirugía de revisión" class="boton boton-linea">Consultar por revisión</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- IMC -->
+<section id="imc" aria-labelledby="t-imc" class="px-5 py-20 lg:px-8 lg:py-28">
+  <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:gap-20">
+    <div>
+      <h2 id="t-imc" class="titulo max-w-[15ch]">¿La cirugía bariátrica es para mí?</h2>
+      <p class="mt-5 max-w-[52ch] text-lg leading-relaxed text-tinta-2">Tu índice de masa corporal (IMC) es el primer dato que se revisa. Calcúlalo aquí para llegar a la consulta con una idea más clara.</p>
+      <p class="mt-4 max-w-[52ch] leading-relaxed text-tinta-2">El resultado es orientativo, solo para adultos, y no reemplaza la evaluación médica. Tus datos no se guardan ni se envían.</p>
+    </div>
+    <form id="form-imc" novalidate class="rounded-[2rem] bg-niebla p-7 sm:p-9">
+      <div class="grid gap-5 sm:grid-cols-2">
+        <div><label for="peso" class="etiqueta">Peso en kilos</label><input id="peso" inputmode="decimal" autocomplete="off" placeholder="Ej. 98" class="campo" aria-describedby="res-imc"></div>
+        <div><label for="talla" class="etiqueta">Talla en centímetros</label><input id="talla" inputmode="decimal" autocomplete="off" placeholder="Ej. 165" class="campo" aria-describedby="res-imc"></div>
+      </div>
+      <label class="mt-5 flex cursor-pointer items-start gap-3 leading-snug"><input id="enfermedad" type="checkbox" class="casilla"><span>Tengo diabetes tipo 2, presión alta o apnea del sueño</span></label>
+      <button class="boton boton-azul mt-6 w-full">Calcular mi IMC</button>
+      <div id="res-imc" aria-live="polite" class="mt-6 empty:hidden"></div>
+    </form>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section id="proceso" aria-labelledby="t-proceso" class="bg-profundo px-5 py-20 text-white lg:px-8 lg:py-28">
+  <div class="mx-auto max-w-7xl">
+    <h2 id="t-proceso" class="titulo max-w-[20ch]">Así será tu atención, de la primera cita al control</h2>
+    <ol class="recorrido mt-14">
+      <li><span class="paso">1</span><div><h3>Agendas tu consulta</h3><p>Nos escribes o llamas y coordinamos el día y la hora.</p></div></li>
+      <li><span class="paso">2</span><div><h3>Conversas con el especialista</h3><p>Revisa tus síntomas, antecedentes y exámenes anteriores.</p></div></li>
+      <li><span class="paso">3</span><div><h3>Te haces los estudios</h3><p>Endoscopía, análisis u otras pruebas, según tu caso.</p></div></li>
+      <li><span class="paso">4</span><div><h3>Recibes tratamiento</h3><p>Te explicamos las opciones, los riesgos y la preparación antes de decidir.</p></div></li>
+      <li><span class="paso paso-luz">5</span><div><h3>Vuelves a control</h3><p>Seguimos tu recuperación y ajustamos las indicaciones.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- TESTIMONIOS: reemplazar por testimonios reales y autorizados -->
+<section id="testimonios" aria-labelledby="t-testimonios" class="px-5 py-20 lg:px-8 lg:py-28">
+  <div class="mx-auto max-w-7xl">
+    <div class="flex flex-wrap items-end justify-between gap-5">
+      <h2 id="t-testimonios" class="titulo">Lo que cuentan nuestros pacientes</h2>
+      <p class="rounded-lg bg-luz/30 px-4 py-2 text-sm font-semibold text-profundo">Textos de ejemplo, por reemplazar</p>
+    </div>
+    <div class="mt-12 grid gap-10 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
+      <figure class="rounded-[2rem] rounded-bl-none bg-niebla p-8 sm:p-11">
+        <blockquote class="text-2xl font-semibold leading-snug tracking-tight sm:text-3xl">“Llegué con miedo al examen. Me explicaron cada paso y después vi en la pantalla qué causaba mi malestar.”</blockquote>
+        <figcaption class="mt-7 text-tinta-2">Paciente de ejemplo, endoscopía</figcaption>
+      </figure>
+      <div class="grid content-center gap-9">
+        <figure><blockquote class="text-lg leading-relaxed">“Compararon conmigo la manga y el bypass. Pude decidir con calma y sabiendo qué cuidados tendría después.”</blockquote><figcaption class="mt-3 text-tinta-2">Paciente de ejemplo, cirugía bariátrica</figcaption></figure>
+        <figure class="border-t border-niebla-2 pt-9"><blockquote class="text-lg leading-relaxed">“Ya me habían operado antes. Aquí estudiaron mi caso desde el inicio antes de proponerme una revisión.”</blockquote><figcaption class="mt-3 text-tinta-2">Paciente de ejemplo, cirugía de revisión</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section id="preguntas" aria-labelledby="t-preguntas" class="bg-niebla px-5 py-20 lg:px-8 lg:py-28">
+  <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
+    <h2 id="t-preguntas" class="titulo max-w-[14ch]">Preguntas antes de tu cita</h2>
+    <div class="grid gap-3">
+      <details class="pregunta"><summary>¿La endoscopía duele?<svg aria-hidden="true" class="lucide lucide-chevron-down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m6 9 6 6 6-6" /> </svg></summary><p>Puede causar molestias, por eso suele hacerse con anestesia en la garganta o con sedación. El médico te indicará qué opción corresponde en tu caso.</p></details>
+      <details class="pregunta"><summary>¿Debo ir en ayunas?<svg aria-hidden="true" class="lucide lucide-chevron-down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m6 9 6 6 6-6" /> </svg></summary><p>Sí, el estómago debe estar vacío. El centro te indicará cuántas horas de ayuno necesitas. Avisa si tomas medicamentos, sobre todo para la diabetes o anticoagulantes, y no los suspendas por tu cuenta.</p></details>
+      <details class="pregunta"><summary>¿Puedo ir sin acompañante?<svg aria-hidden="true" class="lucide lucide-chevron-down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m6 9 6 6 6-6" /> </svg></summary><p>Si vas a recibir sedación, ven con un adulto que te acompañe a casa. Ese día no debes conducir.</p></details>
+      <details class="pregunta"><summary>¿Qué es mejor, la manga o el bypass?<svg aria-hidden="true" class="lucide lucide-chevron-down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m6 9 6 6 6-6" /> </svg></summary><p>Depende de tu peso, tus enfermedades, si tienes reflujo y tus cirugías anteriores. Ambas requieren cambios de alimentación y controles permanentes.</p></details>
+      <details class="pregunta"><summary>Me operé y recuperé peso. ¿Qué puedo hacer?<svg aria-hidden="true" class="lucide lucide-chevron-down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m6 9 6 6 6-6" /> </svg></summary><p>Primero hay que encontrar la causa, con una consulta y estudios como la endoscopía. No siempre se necesita otra cirugía.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" aria-labelledby="t-contacto" class="bg-azul px-5 py-20 text-white lg:px-8 lg:py-28">
+  <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:gap-20">
+    <div>
+      <h2 id="t-contacto" class="titulo max-w-[13ch]">Agenda tu consulta</h2>
+      <p class="mt-5 max-w-[46ch] text-lg leading-relaxed text-white/90">Completa tus datos y se abrirá WhatsApp con el mensaje listo. Solo tienes que enviarlo.</p>
+      <ul class="mt-10 grid gap-6 text-lg">
+        <li class="flex gap-4"><svg aria-hidden="true" class="lucide lucide-phone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /> </svg><span data-dato="telefono">Teléfono por confirmar</span></li>
+        <li class="flex gap-4"><svg aria-hidden="true" class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /> </svg><span><span data-dato="direccion">Dirección por confirmar</span><br><a href="https://www.google.com/maps/search/?api=1&amp;query=-8.1033498,-79.0364279" target="_blank" rel="noopener" class="inline-block py-2 font-semibold underline underline-offset-4 hover:text-luz">Ver en el mapa</a></span></li>
+        <li class="flex gap-4"><svg aria-hidden="true" class="lucide lucide-clock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10" /> <polyline points="12 6 12 12 16 14" /> </svg><span data-dato="horario">Horario por confirmar</span></li>
+      </ul>
+      <p class="mt-10 max-w-[46ch] border-t border-white/30 pt-6 leading-relaxed">Si vomitas sangre, tienes heces negras o un dolor abdominal intenso, no esperes una cita. Acude a emergencias.</p>
+    </div>
+    <form id="form-contacto" novalidate class="rounded-[2rem] bg-white p-7 text-tinta sm:p-9">
+      <div class="grid gap-5">
+        <div><label for="nombre" class="etiqueta">Nombre y apellido</label><input id="nombre" name="nombre" autocomplete="name" class="campo" aria-describedby="e-nombre"><p id="e-nombre" class="error"></p></div>
+        <div><label for="celular" class="etiqueta">Celular</label><input id="celular" name="celular" type="tel" inputmode="tel" autocomplete="tel" class="campo" aria-describedby="e-celular"><p id="e-celular" class="error"></p></div>
+        <div><label for="servicio" class="etiqueta">¿Qué necesitas?</label>
+          <select id="servicio" name="servicio" class="campo"><option>Consulta general</option><option>Endoscopía avanzada</option><option>Manga gástrica</option><option>Bypass gástrico</option><option>Cirugía de revisión</option></select></div>
+        <div><label for="mensaje" class="etiqueta">Mensaje (opcional)</label><textarea id="mensaje" name="mensaje" rows="3" class="campo"></textarea></div>
+        <div><label class="flex cursor-pointer items-start gap-3 leading-snug"><input id="acepto" type="checkbox" class="casilla" aria-describedby="e-acepto"><span>Autorizo el uso de mis datos, incluidos los de salud que yo indique, para coordinar mi cita, según la <button type="button" data-legal="privacidad" class="cursor-pointer font-semibold text-azul underline underline-offset-4">Política de privacidad</button></span></label><p id="e-acepto" class="error"></p></div>
+        <button class="boton boton-luz boton-grande w-full"><svg aria-hidden="true" class="lucide lucide-message-circle" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /> </svg>Continuar en WhatsApp</button>
+        <p id="estado-form" role="status" class="rounded-xl bg-niebla p-4 font-medium empty:hidden"></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="bg-profundo px-5 py-14 text-white lg:px-8">
+  <div class="mx-auto grid max-w-7xl gap-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr]">
+    <div>
+      <p class="max-w-[42ch] leading-relaxed text-celeste">Gastroenterología y cirugía general laparoscópica. La información de este sitio no reemplaza una consulta médica.</p>
+      <div class="mt-6 flex gap-3">
+        <a data-red="facebook" href="#contacto" aria-label="Facebook" class="red"><svg aria-hidden="true" class="lucide lucide-facebook" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /> </svg></a>
+      </div>
+    </div>
+    <nav aria-label="Servicios"><h2 class="font-bold">Servicios</h2>
+      <ul class="mt-3"><li><a class="pie" href="#servicios">Endoscopía avanzada</a></li><li><a class="pie" href="#servicios">Manga gástrica</a></li><li><a class="pie" href="#servicios">Bypass gástrico</a></li><li><a class="pie" href="#servicios">Cirugía de revisión</a></li></ul></nav>
+    <nav aria-label="Legal"><h2 class="font-bold">Legal</h2>
+      <ul class="mt-3"><li><button type="button" class="pie" data-legal="privacidad">Política de privacidad</button></li><li><button type="button" class="pie" data-legal="terminos">Términos de uso</button></li><li><button type="button" class="pie" data-legal="reclamos">Libro de Reclamaciones en Salud</button></li></ul></nav>
+  </div>
+  <div class="mx-auto mt-12 flex max-w-7xl flex-wrap items-center justify-between gap-8 border-t border-white/20 pt-8">
+    <p class="text-sm text-celeste">© <span id="anio">2026</span> Todos los derechos reservados</p>
+    <a href="#inicio" class="marca marca-clara ml-auto"><img src="img/simbolo.svg" width="96" height="96" alt="" class="size-20 rounded-full ring-2 ring-white sm:size-24"><span class="marca-nombre"><span>Centro de Video</span> <strong>Endoscopía Digestiva</strong> <span>del Norte</span></span></a>
+  </div>
+</footer>
+
+<!-- TEXTOS LEGALES: borradores. Quitar los avisos .borrador cuando un abogado los apruebe -->
+<dialog id="privacidad" class="legal" aria-labelledby="t-privacidad">
+  <header><h2 id="t-privacidad">Política de privacidad</h2><form method="dialog"><button class="cerrar" aria-label="Cerrar"><svg aria-hidden="true" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button></form></header>
+  <div class="legal-texto">
+    <p class="borrador">Borrador, pendiente de revisión legal</p>
+    <p>Aquí explicamos qué datos personales usamos cuando nos escribes desde este sitio, para qué y cómo puedes controlarlos. Se rige por la Ley 29733, Ley de Protección de Datos Personales, y su Reglamento, aprobado por Decreto Supremo 016-2024-JUS.</p>
+    <h3>Quién es responsable de tus datos</h3>
+    <p><span data-dato="razonSocial">[Razón social por completar]</span>, con RUC <span data-dato="ruc">[RUC por completar]</span> y domicilio en <span data-dato="direccion"></span>. Para cualquier consulta sobre tus datos escribe a <span data-dato="correo">[correo por completar]</span>.</p>
+    <h3>Qué datos usamos</h3>
+    <ul>
+      <li>Tu nombre, celular y el servicio que te interesa. Los necesitamos para coordinar tu cita.</li>
+      <li>El mensaje que escribas, que es opcional. Evita incluir detalles médicos que no sean necesarios para agendar.</li>
+    </ul>
+    <p>El servicio que eliges o lo que escribes puede revelar información sobre tu salud, que es un dato sensible. Por eso te pedimos autorización expresa antes de continuar.</p>
+    <p>La calculadora de IMC y la hoja de reclamación funcionan en tu propio dispositivo. Este sitio no guarda ni recibe lo que escribes en ellas.</p>
+    <h3>Para qué los usamos</h3>
+    <p>Solo para responder tu consulta y coordinar tu atención. No los usamos para publicidad ni tomamos decisiones automatizadas con ellos. Si no nos das los datos obligatorios, no podremos agendar tu cita por este medio, pero puedes acudir al centro.</p>
+    <h3>Quién los recibe</h3>
+    <p>El formulario abre WhatsApp con tu mensaje y tú decides si lo envías. WhatsApp es un servicio de otra empresa y puede tratar datos fuera del Perú, según sus propias condiciones. No vendemos tus datos. Solo los entregaremos a terceros si lo autorizas o si la ley lo exige.</p>
+    <h3>Dónde y cuánto tiempo los guardamos</h3>
+    <p>Se guardan en el banco de datos <span data-dato="bancoDatos">[nombre y código de registro por completar]</span>, durante <span data-dato="plazoDatos">[plazo por completar]</span>. Si te atiendes en el centro, tu historia clínica se conserva según las normas de salud.</p>
+    <h3>Tus derechos</h3>
+    <p>Puedes pedir información sobre el uso de tus datos, acceder a ellos, corregirlos, cancelarlos, oponerte a su uso, solicitar su portabilidad o retirar tu autorización. Escríbenos o acércate al centro con una copia de tu documento de identidad.</p>
+    <ul>
+      <li>Información: respondemos en un máximo de 8 días hábiles.</li>
+      <li>Acceso: en un máximo de 20 días hábiles.</li>
+      <li>Rectificación, cancelación u oposición: en un máximo de 10 días hábiles.</li>
+    </ul>
+    <p>Salvo en el derecho de información, el plazo puede ampliarse una sola vez, por un periodo igual como máximo. Te avisaremos el motivo. Si no estás conforme, puedes acudir a la Autoridad Nacional de Protección de Datos Personales.</p>
+    <h3>Menores de edad</h3>
+    <p>Para menores de 14 años, el formulario debe llenarlo su madre, padre o tutor.</p>
+    <h3>Cookies</h3>
+    <p>Este sitio no usa cookies propias ni herramientas de seguimiento.</p>
+  </div>
+</dialog>
+
+<dialog id="terminos" class="legal" aria-labelledby="t-terminos">
+  <header><h2 id="t-terminos">Términos de uso</h2><form method="dialog"><button class="cerrar" aria-label="Cerrar"><svg aria-hidden="true" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button></form></header>
+  <div class="legal-texto">
+    <p class="borrador">Borrador, pendiente de revisión legal</p>
+    <p>Este sitio pertenece a <span data-dato="razonSocial">[Razón social por completar]</span>, con RUC <span data-dato="ruc">[RUC por completar]</span>. Al usarlo, aceptas estas condiciones.</p>
+    <h3>La información no reemplaza una consulta</h3>
+    <p>Los textos, ilustraciones y la calculadora de IMC son orientativos. No son un diagnóstico ni una indicación de tratamiento. Cada caso debe evaluarse en consulta. Ante una emergencia, acude al establecimiento de salud más cercano.</p>
+    <h3>Citas</h3>
+    <p>Enviar el formulario o un mensaje no confirma una cita. La cita queda confirmada cuando el centro te responde con el día y la hora.</p>
+    <h3>Resultados</h3>
+    <p>Todo procedimiento médico tiene riesgos y sus resultados varían en cada persona. Antes de cualquier procedimiento recibirás una explicación y se te pedirá tu consentimiento informado.</p>
+    <h3>Uso del sitio</h3>
+    <p>Usa datos verdaderos y no intentes alterar el funcionamiento del sitio. Los textos, imágenes, el nombre y el logo no pueden usarse con fines comerciales sin autorización del centro.</p>
+    <h3>Servicios de terceros</h3>
+    <p>El sitio enlaza a WhatsApp, Facebook y Google Maps. Cada uno tiene sus propias condiciones y el centro no controla su funcionamiento.</p>
+    <h3>Cambios y ley aplicable</h3>
+    <p>Podemos actualizar estos términos y publicaremos aquí la versión vigente. Se aplican las leyes del Perú. Estas condiciones no limitan los derechos que la ley te reconoce como paciente o consumidor.</p>
+  </div>
+</dialog>
+
+<dialog id="reclamos" class="legal" aria-labelledby="t-reclamos">
+  <header><h2 id="t-reclamos">Libro de Reclamaciones en Salud</h2><form method="dialog"><button class="cerrar" aria-label="Cerrar"><svg aria-hidden="true" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button></form></header>
+  <div class="legal-texto">
+    <p class="borrador">Borrador, pendiente de revisión legal</p>
+    <p>Si no estás conforme con tu atención, tienes derecho a presentar un reclamo. Es gratuito.</p>
+    <h3>Cómo presentarlo</h3>
+    <ol>
+      <li>Pide el Libro de Reclamaciones en Salud en <span data-dato="direccion"></span>, durante el horario de atención.</li>
+      <li>Completa la hoja y quédate con el original. Debe tener un número para hacer seguimiento.</li>
+      <li>El centro debe atender tu reclamo en un máximo de 30 días hábiles, contados desde el día siguiente de recibirlo.</li>
+    </ol>
+    <p>Si no te atienden o no estás de acuerdo con el resultado, puedes presentar una denuncia ante la Superintendencia Nacional de Salud (SUSALUD) o acudir a su Centro de Conciliación y Arbitraje (CECONAR).</p>
+    <h3>Prepara tu hoja</h3>
+    <p class="aviso"><strong>Llenar este formulario no registra tu reclamo.</strong> Sirve para imprimirlo y llevarlo al centro. Nada de lo que escribas se guarda ni se envía.</p>
+    <form id="form-reclamo" novalidate class="mt-6 grid gap-5 sm:grid-cols-2">
+      <div class="sm:col-span-2"><label for="r-nombre" class="etiqueta">Nombre y apellidos del paciente</label><input id="r-nombre" class="campo" autocomplete="name" data-requerido="Escribe el nombre del paciente." aria-describedby="e-r-nombre"><p id="e-r-nombre" class="error"></p></div>
+      <div><label for="r-doc" class="etiqueta">DNI, CE o pasaporte</label><input id="r-doc" class="campo" autocomplete="off" data-requerido="Escribe el número de documento." aria-describedby="e-r-doc"><p id="e-r-doc" class="error"></p></div>
+      <div><label for="r-tel" class="etiqueta">Teléfono</label><input id="r-tel" type="tel" class="campo" autocomplete="tel"></div>
+      <div class="sm:col-span-2"><label for="r-dom" class="etiqueta">Domicilio</label><input id="r-dom" class="campo" autocomplete="street-address"></div>
+      <div class="sm:col-span-2"><label for="r-correo" class="etiqueta">Correo (opcional)</label><input id="r-correo" type="email" class="campo" autocomplete="email"></div>
+      <div class="sm:col-span-2"><label for="r-tercero" class="etiqueta">Si reclamas por otra persona, tu nombre y documento</label><input id="r-tercero" class="campo" autocomplete="off"></div>
+      <div class="sm:col-span-2"><label for="r-fecha" class="etiqueta">Fecha en que ocurrió</label><input id="r-fecha" type="date" class="campo"></div>
+      <div class="sm:col-span-2"><label for="r-detalle" class="etiqueta">¿Qué pasó?</label><textarea id="r-detalle" rows="5" class="campo" data-requerido="Cuenta qué pasó." aria-describedby="e-r-detalle"></textarea><p id="e-r-detalle" class="error"></p></div>
+      <div class="sm:col-span-2"><label for="r-pedido" class="etiqueta">¿Qué solución pides?</label><textarea id="r-pedido" rows="3" class="campo"></textarea></div>
+      <label class="flex cursor-pointer items-start gap-3 leading-snug sm:col-span-2"><input id="r-email-ok" type="checkbox" class="casilla"><span>Autorizo que me envíen el resultado al correo indicado</span></label>
+      <button class="boton boton-azul sm:col-span-2">Imprimir o guardar en PDF</button>
+    </form>
+  </div>
+</dialog>
+
+<section id="hoja" aria-hidden="true">
+  <h1>Hoja de reclamación en salud</h1>
+  <p>Documento preparado por el paciente. Se considera presentado cuando el centro lo registra y le asigna un número.</p>
+  <p><b>Número de reclamo (lo asigna el centro):</b> ____________________ &nbsp; <b>Fecha y hora:</b> ____________________</p>
+  <p><b>Establecimiento:</b> Centro de Video Endoscopía Digestiva del Norte. <span data-dato="razonSocial">[Razón social por completar]</span>. RUC <span data-dato="ruc">[por completar]</span>. Código RENIPRESS <span data-dato="renipress">[por completar]</span>. <span data-dato="direccion"></span></p>
+  <dl></dl>
+  <p class="firmas"><span>Firma o huella de quien reclama</span><span>Firma del responsable del libro</span></p>
+</section>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

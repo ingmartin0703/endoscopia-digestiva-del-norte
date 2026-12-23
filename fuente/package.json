@@ -1,0 +1,11 @@
+{
+  "name": "endoscopia-digestiva-del-norte",
+  "private": true,
+  "scripts": {
+    "estilos": "tailwindcss -i estilos.css -o ../css/estilos.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}
